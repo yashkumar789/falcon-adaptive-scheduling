@@ -1,0 +1,9 @@
+pattern,policy,spacing,age_limit,p95_ticks,queries_per_1000_ticks
+steady,serial,90,98,3433.5999999999995,10.1233
+steady,parallel,90,98,337.04999999999995,11.0595
+steady,depth,90,98,339.14999999999986,11.0595
+steady,age,90,98,3433.5999999999995,10.1233
+bursty,serial,90,98,4330.5,10.1268
+bursty,parallel,90,98,1141.05,11.2042
+bursty,depth,90,98,1141.05,11.2042
+bursty,age,90,98,1141.05,11.2042
